@@ -26,6 +26,6 @@ We integrated Gemini as the **Core Intelligence Layer**:
 
 
 
-https://truth-chain.vercel.app
+https://truth-chain-git-main-avinashar53912-6224s-projects.vercel.app
 
 Type that URL directly in your browser  , 
