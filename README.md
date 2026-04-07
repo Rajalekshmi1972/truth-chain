@@ -1,36 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# TRUTHCHAIN: The Cryptographic Integrity Engine
+## 🚩 Problem Statement
+In 2026, the internet is flooded with AI-generated misinformation, "deep-text" fakes, and emotionally manipulative clickbait. 
+- **The Issue:** Standard fact-checkers are slow, manual, and lack a permanent "audit trail." 
+- **The Risk:** Once a fake story is debunked, the original "verified" version is often lost or tampered with, leaving users confused about what is actually true.
 
-## Getting Started
+## 🚀 Project Description
+How it works:
+1. **NLP Stress Analysis:** Scans for "urgency language," emotional manipulation, and vague sourcing.
+2. **Real-Time Fact-Checking:** Uses AI Agents to cross-reference claims against live global news sources (Reuters, AP).
+3. **The Trust Trail (Merkle Tree):** Generates a unique SHA-256 Merkle Root. This acts as a digital "seal" that proves a specific version of a document was verified at a specific time.
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+   🤖 Google AI Usage
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Tools / Models Used
+* **Gemini 1.5 Pro / Flash:** Used for deep linguistic analysis and reasoning.
+* **Google Search Tool (via Gemini):** Used for real-time web-grounding and fact-verification.
+* **Google Anti Gravity IDE:** Used for agentic "vibe-coding" and autonomous browser-based testing.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+* How Google AI Was Used
+We integrated Gemini as the **Core Intelligence Layer**:
+- **Reasoning:** Gemini identifies logical fallacies and "stress markers" that human readers often miss.
+- **Grounding:** We used Gemini's search capabilities to compare user-submitted text against live news data.
+- **Agentic Workflow:** In the Anti Gravity IDE, we deployed agents to autonomously browse the web and verify claims, significantly speeding up the research process.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
 
-To learn more about Next.js, take a look at the following resources:
+https://truth-chain.vercel.app
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way "I  PREFERED  is  the  use  of  vercel    because     google  cloud  no credits  "[Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) f of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Type that URL directly in your browser  , 
